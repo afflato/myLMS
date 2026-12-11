@@ -21,7 +21,7 @@ spec:
             - containerPort: 8080
           env:
             - name: APP_CORS_ALLOWED_ORIGINS
-            value: "http://localhost:5173,http://localhost:3000,https://YOUR-KILLERCODA-URL"
+              value: "http://localhost:5173,http://localhost:3000,https://YOUR-KILLERCODA-URL"
           resources:
             requests:
               memory: "256Mi"
